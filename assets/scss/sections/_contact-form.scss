@@ -1,0 +1,321 @@
+.contact {
+  &__body {
+    display: flex;
+    gap: 20px;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    &-title {
+      font-family: $second-family;
+      font-weight: 400;
+      font-size: 30px;
+      line-height: 114%;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #272727;
+      margin-bottom: 10px;
+    }
+
+    & p {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 138%;
+      letter-spacing: 0.03em;
+      color: #3a3a3a;
+      margin-bottom: 30px;
+    }
+
+    &-contact {
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+    }
+
+    &-office {
+      display: flex;
+      flex-direction: column;
+
+      &--title {
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 20px;
+        letter-spacing: 0.06em;
+        text-decoration: underline;
+        text-decoration-skip-ink: none;
+        text-transform: uppercase;
+        color: #272727;
+        margin-bottom: 14px;
+      }
+
+      & address {
+        font-family: $font-family;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 138%;
+        letter-spacing: 0.03em;
+        color: #3a3a3a;
+        margin-bottom: 10px;
+      }
+
+      & a {
+        font-family: $font-family;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 138%;
+        letter-spacing: 0.03em;
+        color: #3a3a3a;
+        margin-bottom: 10px;
+      }
+    }
+
+    &-management {
+      display: flex;
+      flex-direction: column;
+
+      &--title {
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 20px;
+        letter-spacing: 0.06em;
+        text-decoration: underline;
+        text-decoration-skip-ink: none;
+        text-transform: uppercase;
+        color: #272727;
+        margin-bottom: 14px;
+      }
+
+      & address {
+        font-family: $font-family;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 138%;
+        letter-spacing: 0.03em;
+        color: #3a3a3a;
+        margin-bottom: 10px;
+      }
+
+      & a {
+        font-family: $font-family;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 138%;
+        letter-spacing: 0.03em;
+        color: #3a3a3a;
+        margin-bottom: 10px;
+      }
+    }
+  }
+
+  &__questions {
+    display: flex;
+    flex-direction: column;
+
+    &-title {
+      font-family: $second-family;
+      font-weight: 400;
+      font-size: 30px;
+      line-height: 114%;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #272727;
+      margin-bottom: 10px;
+    }
+
+    & p {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 138%;
+      letter-spacing: 0.03em;
+      color: #3a3a3a;
+      margin-bottom: 30px;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 0 1 640px;
+
+    &-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-bottom: 46px;
+    }
+
+    &-row {
+      display: flex;
+      gap: 20px;
+
+      & input {
+        font-family: $font-family;
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 138%;
+        letter-spacing: 0.03em;
+        color: #3a3a3a;
+        border: 1px solid #d9d9d9;
+        padding: 20px;
+        background: #fff;
+      }
+    }
+
+    & input {
+      border: 1px solid #d9d9d9;
+      padding: 20px;
+      background: #fff;
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 138%;
+      letter-spacing: 0.03em;
+      color: #3a3a3a;
+    }
+
+    & textarea {
+      border: 1px solid #d9d9d9;
+      padding: 20px;
+      background: #fff;
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 138%;
+      letter-spacing: 0.03em;
+      color: #3a3a3a;
+    }
+
+    &-button {
+      padding: 16px 50px;
+      background: #272727;
+      font-family: $font-family;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 148%;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #fff;
+    }
+  }
+
+  &__address {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    & img {
+      display: block;
+      max-width: 100%;
+    }
+
+    &-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      flex: 0 1 640px;
+    }
+
+    &-info {
+      &--title {
+        font-family: $second-family;
+        font-weight: 400;
+        font-size: 30px;
+        line-height: 114%;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #272727;
+        margin-bottom: 10px;
+      }
+
+      & p {
+        font-family: $font-family;
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 138%;
+        letter-spacing: 0.03em;
+        color: #3a3a3a;
+        margin-bottom: 30px;
+      }
+
+      &--address {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      &--usa {
+        &-title {
+          font-family: $second-family;
+          font-weight: 400;
+          font-size: 20px;
+          letter-spacing: 0.06em;
+          text-decoration: underline;
+          text-decoration-skip-ink: none;
+          text-transform: uppercase;
+          color: #272727;
+          margin-bottom: 14px;
+        }
+
+        & address {
+          font-family: $font-family;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 138%;
+          letter-spacing: 0.03em;
+          color: #3a3a3a;
+          margin-bottom: 4px;
+        }
+
+        & a {
+          font-family: $font-family;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 138%;
+          letter-spacing: 0.03em;
+          color: #3a3a3a;
+          margin-bottom: 4px;
+        }
+      }
+
+      &--france {
+        &-title {
+          font-family: $second-family;
+          font-weight: 400;
+          font-size: 20px;
+          letter-spacing: 0.06em;
+          text-decoration: underline;
+          text-decoration-skip-ink: none;
+          text-transform: uppercase;
+          color: #272727;
+          margin-bottom: 14px;
+        }
+
+        & address {
+          font-family: $font-family;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 138%;
+          letter-spacing: 0.03em;
+          color: #3a3a3a;
+          margin-bottom: 4px;
+        }
+
+        & a {
+          font-family: $font-family;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 138%;
+          letter-spacing: 0.03em;
+          color: #3a3a3a;
+          margin-bottom: 4px;
+        }
+      }
+    }
+  }
+}

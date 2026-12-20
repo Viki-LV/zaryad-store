@@ -1,0 +1,36 @@
+.posts {
+  padding-block: clamp(40px, calc(14.653px + 7.921vw), 120px);
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &__items {
+    flex: 1 1 calc(33.3333% - 12px);
+
+    @media (max-width:$mobileSmall) {
+      flex: 1 1 100%;
+    }
+  }
+
+  &__image {
+    margin-bottom: clamp(7px, calc(4.782px + 0.693vw), 14px);
+    & img {
+      display: block;
+      max-width: 100%;
+    }
+  }
+
+  &__date {
+    margin-bottom: clamp(3px, calc(2.05px + 0.297vw), 6px);
+  }
+}

@@ -1,0 +1,78 @@
+.title {
+  font-family: $second-family;
+  font-weight: 300;
+  line-height: 114%;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #272727;
+
+  &.title-h1 {
+    font-size: clamp(40px, calc(31.4px + 2.688vw), 83px);
+  }
+
+  &.title-h2 {
+    font-family: $font-family;
+    font-size: clamp(15px, calc(11.2px + 1.188vw), 34px);
+    line-height: 138%;
+    text-align: center;
+    text-transform: none;
+    color: #3a3a3a;
+  }
+
+  &.title-h3 {
+    font-size: clamp(15px, calc(11.4px + 1.125vw), 33px);
+  }
+
+  &.title-h4 {
+    font-size: clamp(16px, calc(13.2px + 0.875vw), 30px);
+    font-weight: 400;
+    letter-spacing: 0.06em;
+  }
+
+  &.title-h5 {
+    font-size: clamp(10px, calc(8px + 0.625vw), 20px);
+    font-weight: 400;
+    letter-spacing: 0.06em;
+  }
+
+  &.title-h6 {
+    font-family: $font-family;
+    font-size: clamp(8px, calc(6.4px + 0.5vw), 16px);
+    color: #3a3a3a;
+    letter-spacing: 0.03em;
+    line-height: 138%;
+    text-transform: none;
+  }
+
+  &.title-h7 {
+    font-size: clamp(15px, calc(12px + 0.938vw), 30px);
+    letter-spacing: 0.16em;
+  }
+
+  &.title-h8 {
+    font-size: clamp(15px, calc(12px + 0.938vw), 30px);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    color: #fff;
+  }
+
+  &.title-light {
+    font-family: $font-family;
+    font-weight: 500;
+    font-size: clamp(8px, calc(6.8px + 0.375vw), 14px);
+    line-height: 148%;
+    letter-spacing: 0.01em;
+
+    &:hover {
+      color: #72aec8;
+    }
+  }
+
+  &.title-price {
+    font-family: $font-family;
+    font-weight: 400;
+    font-size: clamp(10px, calc(8px + 0.625vw), 20px);
+    letter-spacing: 0.03em;
+    color: #72aec8;
+  }
+}

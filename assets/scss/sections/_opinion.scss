@@ -1,0 +1,32 @@
+.opinion {
+
+  &__body {
+    max-width: 1015px;
+    margin: 0 auto;
+  }
+  &__image {
+
+    & img {
+      display: block;
+      max-width: 100%;
+      color: #ebeff1;
+      margin: 0 auto;
+    }
+  }
+
+  &__text {
+    margin-bottom: clamp(10px, calc(3.663px + 1.98vw), 30px);
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 8px;
+  }
+
+  &__stars {
+    margin-bottom: 8px;
+  }
+}

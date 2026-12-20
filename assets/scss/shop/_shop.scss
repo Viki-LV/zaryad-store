@@ -1,0 +1,132 @@
+.shop {
+  padding-block: clamp(40px, calc(14.653px + 7.921vw), 120px);
+
+  &__body {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    // padding-inline: clamp(120px, calc(59.802px + 18.812vw), 310px);
+  }
+
+  &__left {
+    flex: 0 1 970px;
+  }
+
+  &__right {
+    flex: 0 1 290px;
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: clamp(10px, calc(6.832px + 0.99vw), 20px);
+  }
+
+  &__col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  &__photo {
+    margin-bottom: clamp(5px, calc(3.416px + 0.495vw), 10px);
+
+    & img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+    }
+  }
+
+  &__title {
+    color: #272727;
+    transition: color 0.3s ease-in-out;
+
+    &:hover {
+      color: #72aec8;
+    }
+  }
+
+  &__down {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+  }
+
+  &__categories {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    &-title {
+      font-family: $second-family;
+      font-weight: 400;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: underline;
+      text-decoration-skip-ink: none;
+      color: #272727;
+    }
+  }
+
+  &__row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+
+    & a {
+      font-family: $font-family;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 138%;
+      letter-spacing: 0.03em;
+      color: #3a3a3a;
+
+      &:hover {
+        color: #72aec8;
+      }
+    }
+  }
+
+  &__look {
+    border: 1px solid #eee;
+    padding: 10px 0px 10px 30px;
+    flex: 0 1 237px;
+    height: 53px;
+    box-shadow: 0 0 44px 0 rgba(0, 0, 0, 0.08);
+    background: #fff;
+  }
+
+  &__button {
+    width: 53px;
+    height: 53px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #272727;
+  }
+
+  &__search {
+    display: flex;
+    margin-bottom: 40px;
+  }
+}
+
+.orderby {
+  font-family: $font-family;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 138%;
+  letter-spacing: 0.03em;
+  color: #3a3a3a;
+  border: 0;
+}

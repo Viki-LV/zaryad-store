@@ -1,0 +1,411 @@
+.product-tabs {
+  margin-bottom: clamp(40px, calc(13.878px + 8.163vw), 120px);
+}
+
+.tabs.wc-tabs {
+  display: flex;
+  justify-content: center;
+  gap: clamp(20px, calc(7.327px + 3.96vw), 60px);
+  border-bottom: 1px solid #cdcdcd;
+  margin-bottom: clamp(20px, calc(13.663px + 1.98vw), 40px);
+
+  @media (max-width: $mobileSmall) {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  & li {
+    position: relative;
+
+    & a {
+      display: block;
+      padding-bottom: 20px;
+      font-family: $second-family;
+      font-weight: 400;
+      font-size: clamp(18px, calc(14.198px + 1.188vw), 30px);
+      line-height: 114%;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: #9b9b9b;
+      transition: color 0.3s ease-in-out;
+
+      &:hover {
+        color: #72aec8;
+      }
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 100%;
+      height: 3px;
+      background: #72aec8;
+      transform: scaleX(0);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    &.active {
+      & a {
+        color: #272727;
+      }
+
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+  }
+}
+
+.woocommerce-Tabs-panel {
+  font-family: $font-family;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 138%;
+  letter-spacing: 0.03em;
+  color: #3a3a3a;
+
+  & > h2 {
+    display: none;
+  }
+
+  &--description {
+    max-width: 970px;
+    margin-inline: auto;
+
+    & p:not(:last-child) {
+      margin-bottom: 20px;
+    }
+
+    & ul {
+      padding-left: 25px;
+      margin-bottom: 40px;
+
+      & li {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+
+        &::before {
+          content: '';
+          flex: 0 0 5px;
+          width: 5px;
+          height: 5px;
+          background-color: #000;
+          border-radius: 50%;
+        }
+      }
+    }
+  }
+}
+
+// ---------- Додаткова інформація (таблиця атрибутів) ----------
+
+.woocommerce-product-attributes {
+  width: 100%;
+  max-width: 970px;
+  margin-inline: auto;
+  border-collapse: collapse;
+
+  &-item {
+    border-bottom: 1px solid #eee;
+  }
+
+  &-item__label,
+  &-item__value {
+    padding: 16px 20px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  &-item__label {
+    width: 30%;
+    font-family: $second-family;
+    font-weight: 400;
+    font-size: 18px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #272727;
+  }
+
+  &-item__value p {
+    margin: 0;
+  }
+}
+
+// ---------- Відгуки ----------
+
+.woocommerce-Reviews {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: clamp(30px, calc(17.327px + 3.96vw), 70px);
+
+  @media (max-width: $tablet) {
+    grid-template-columns: 1fr;
+  }
+
+  & .clear {
+    display: none;
+  }
+
+  & .woocommerce-Reviews-title {
+    display: none;
+  }
+
+  & .woocommerce-noreviews {
+    padding: 30px;
+    border: 1px solid #eee;
+    box-shadow: 0 0 44px 0 rgba(0, 0, 0, 0.08);
+    background: #fff;
+    text-align: center;
+  }
+
+  & .commentlist {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  & .comment_container {
+    display: flex;
+    gap: 20px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eee;
+
+    & .avatar {
+      flex: 0 0 60px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+
+  & .comment-text {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    & .meta {
+      font-size: 14px;
+      color: #9b9b9b;
+    }
+
+    & .description p {
+      font-weight: 400;
+    }
+  }
+
+  & .woocommerce-review__author {
+    font-family: $second-family;
+    font-weight: 400;
+    font-size: 18px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #272727;
+  }
+
+  & .woocommerce-review__verified {
+    font-style: normal;
+    color: #72aec8;
+  }
+
+  & .woocommerce-pagination {
+    margin-top: 20px;
+  }
+}
+
+// рейтинг у відгуку: сірі зірки знизу, сині зверху обрізані по ширині
+.star-rating {
+  position: relative;
+  width: 90px;
+  height: 15px;
+  overflow: hidden;
+  background: url(../img/star-gray.svg) repeat-x left center / 18px 15px;
+
+  & span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    overflow: hidden;
+    font-size: 0;
+    background: url(../img/star-blue.svg) repeat-x left center / 18px 15px;
+  }
+}
+
+// ---------- Форма відгуку ----------
+
+#review_form_wrapper {
+  padding: clamp(20px, calc(13.663px + 1.98vw), 40px);
+  border: 1px solid #eee;
+  box-shadow: 0 0 44px 0 rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+.comment-respond {
+  & .comment-reply-title {
+    display: block;
+    margin-bottom: 20px;
+    font-family: $second-family;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #272727;
+  }
+
+  & .comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  & .comment-notes,
+  & .logged-in-as,
+  & .must-log-in {
+    font-size: 14px;
+    color: #9b9b9b;
+
+    & a {
+      color: #72aec8;
+    }
+  }
+
+  & label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: $font-family;
+    font-weight: 400;
+    font-size: 16px;
+    color: #272727;
+  }
+
+  & .required {
+    color: #72aec8;
+  }
+
+  & input[type='text'],
+  & input[type='email'],
+  & textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #eee;
+    background: #fff;
+    font-family: $font-family;
+    font-weight: 400;
+    font-size: 16px;
+    color: #3a3a3a;
+    transition: border-color 0.3s ease-in-out;
+
+    &:focus {
+      outline: none;
+      border-color: #72aec8;
+    }
+  }
+
+  & textarea {
+    min-height: 140px;
+    resize: vertical;
+  }
+
+  & .comment-form-cookies-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    & label {
+      margin-bottom: 0;
+      font-size: 14px;
+      color: #9b9b9b;
+    }
+  }
+
+  & .form-submit {
+    margin: 0;
+
+    & .submit {
+      padding: 16px 50px;
+      border: 0;
+      background: #272727;
+      font-family: $font-family;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 148%;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.3s ease-in-out;
+
+      &:hover {
+        background: #72aec8;
+      }
+    }
+  }
+}
+
+// вибір рейтингу: WooCommerce JS ховає select і генерує p.stars з посиланнями "1 of 5 stars"
+.comment-form-rating {
+  & #rating {
+    display: none;
+  }
+
+  & p.stars {
+    margin: 0;
+
+    & span {
+      display: flex;
+      gap: 6px;
+    }
+
+    & a {
+      display: block;
+      width: 24px;
+      height: 24px;
+      font-size: 0;
+      background: url(../img/star-gray.svg) no-repeat center / contain;
+      transition: background-image 0.15s;
+    }
+
+    // вибраний рейтинг
+    &.selected a {
+      background-image: url(../img/star-blue.svg);
+    }
+
+    &.selected a.active ~ a {
+      background-image: url(../img/star-gray.svg);
+    }
+
+    // наведення: зафарбовуємо всі зірки до курсора включно (і поверх вибраного)
+    & span:hover a,
+    &.selected span:hover a {
+      background-image: url(../img/star-blue.svg);
+    }
+
+    & span a:hover ~ a,
+    &.selected span a:hover ~ a {
+      background-image: url(../img/star-gray.svg);
+    }
+  }
+}
+
+.product {
+  margin-bottom: 120px;
+
+  &-related__top {
+    margin-bottom: 30px;
+  }
+
+  &__price {
+    &::before {
+      display: none;
+    }
+  }
+}

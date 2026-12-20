@@ -1,0 +1,38 @@
+.text {
+  font-family: $second-family;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #848484;
+
+  &.text-h1 {
+    font-size: clamp(6px, calc(4.6px + 0.438vw), 13px);
+  }
+
+  &.text-h2 {
+    font-family: $font-family;
+    font-weight: 500;
+    font-size: clamp(7px, calc(5.6px + 0.438vw), 14px);
+    line-height: 148%;
+    letter-spacing: 0.1em;
+    color: #272727;
+  }
+
+  &.text-h3 {
+    font-weight: 300;
+    font-size: clamp(8px, calc(6.4px + 0.5vw), 16px);
+    line-height: 138%;
+    text-transform: none;
+    color: #fff;
+  }
+
+  &.text-contact {
+    font-family: $font-family;
+    font-size: clamp(8px, calc(6.4px + 0.5vw), 16px);
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+    letter-spacing: 0.03em;
+    color: #000;
+    text-transform: none;
+  }
+}

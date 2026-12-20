@@ -1,0 +1,32 @@
+.intro {
+  background: #edf1f3;
+
+  &__body {
+    text-align: center;
+    margin: 0 auto;
+    padding-block: clamp(20px, calc(1.941px + 5.644vw), 77px);
+  }
+
+  &__title {
+    margin-bottom: clamp(5px, calc(3.416px + 0.495vw), 10px);
+  }
+
+  &__button {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    font-family: $font-family;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 138%;
+    letter-spacing: 0.03em;
+    text-transform: capitalize;
+    color: #3a3a3a;
+
+    &-about {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+    color: #72aec8;
+    }
+  }
+}

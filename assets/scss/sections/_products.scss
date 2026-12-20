@@ -1,0 +1,154 @@
+.products {
+  padding-bottom: clamp(40px, calc(13.878px + 8.163vw), 120px);
+
+  @media (max-width: $mobile) {
+    padding: 80px 0;
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: clamp(10px, calc(3.663px + 1.98vw), 30px);
+
+    @media (max-width: $mobileSmall) {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+  }
+
+  &__item {
+    & img {
+      display: block;
+      max-width: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__title {
+    font-family: $second-family;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 114%;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #272727;
+
+    @media (max-width: $mobileSmall) {
+      font-style: 10px;
+    }
+  }
+
+  &__button {
+    font-family: $font-family;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 148%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #272727;
+  }
+
+
+  &__item {
+
+    &-info {
+      display: flex;
+      justify-content: space-between;
+
+      @media(max-width:$mobile) {
+        justify-content: space-around;
+      }
+    }
+
+    &-title {
+      font-family: $second-family;
+      font-weight: 400;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #272727;
+    }
+
+    &-price {
+      font-family: $font-family;
+      font-weight: 400;
+      font-size: 20px;
+      letter-spacing: 0.03em;
+      color: #72aec8;
+    }
+  }
+
+  &__body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    &:hover {
+
+      & .products__button-add {
+        opacity: 1;
+      }
+      opacity: 10;
+    }
+  }
+
+  &__button-add {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    font-family: $font-family;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 148%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #fff;
+    padding: 8px 54px 8px 30px;
+    background-color: #272727;
+    white-space: nowrap;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+
+    // на тач-екранах наведення немає, тому кнопку показуємо одразу
+    @media (hover: none) {
+      opacity: 1;
+    }
+
+    // WooCommerce після AJAX-додавання вставляє посилання "View cart" — воно тут зайве
+    & + .added_to_cart {
+      display: none;
+    }
+
+    &::after {
+      content: '';
+      background: url(../img/products/cart.svg) no-repeat center;
+      background-size: cover;
+      width: 16px;
+      height: 16px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 30px;
+      z-index: 10px;
+    }
+  }
+}
+
+.product {
+  margin-bottom: 120px;
+
+  &-related__top {
+    margin-bottom: 30px;
+
+  }
+
+  &__price {
+    &::before {
+      display: none;
+    }
+  }
+}

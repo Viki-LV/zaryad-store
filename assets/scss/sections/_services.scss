@@ -1,0 +1,52 @@
+.services {
+  padding-block: clamp(40px, calc(14.653px + 7.921vw), 120px);
+
+  @media (max-width: $mobile) {
+    display: none;
+  }
+
+  @media (max-width: $mobileSmall) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__body {
+    display: flex;
+    gap: 55px;
+    flex-wrap: wrap;
+  }
+
+  &__row {
+    display: flex;
+    gap: 14px;
+  }
+
+  &__item {
+    display: flex;
+    gap: 13px;
+    flex: 1 1 calc(25% - 55px);
+
+    @media (max-width: $tablet) {
+      flex: 1 1 calc(50% - 55px);
+      justify-content: center;
+    }
+
+    @media (max-width: $mobile){
+      flex: 1 1 100%;
+      justify-content: flex-start;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+
+  &__icon {
+    font-size: 28px;
+    color: #72aec8;
+  }
+}

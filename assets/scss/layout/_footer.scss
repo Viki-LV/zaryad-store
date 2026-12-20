@@ -1,0 +1,166 @@
+.footer {
+
+  &__body {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: clamp(10px, calc(-12.178px + 6.931vw), 80px);
+
+    @media(max-width:$tablet) {
+      gap: 25px;
+    }
+  }
+
+
+  &__list {
+    & a {
+        font-family: $font-family;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 148%;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #272727;
+
+        &:hover {
+          color: #72aec8;
+        }
+      }
+  }
+
+  &__column {
+
+    &.footer__column--logo {
+      flex: 0 1 339px;
+
+      @media (max-width:$tablet) {
+        flex: 1 1 100%;
+      }
+    }
+
+
+    &.footer__column--links {
+      flex: 0 1 130px;
+
+      @media(max-width:$tablet) {
+        flex: 0 1 calc(33.3333% - 25px);
+      }
+    }
+
+    &.footer__column--help {
+      flex: 0 1 171pxpx;
+
+      @media(max-width:$tablet) {
+        flex: 0 1 calc(33.3333% - 25px);
+      }
+    }
+
+    &.footer__column--contact {
+      flex: 0 1 242px;
+
+      @media(max-width:$tablet) {
+        flex: 0 1 calc(33.3333% - 25px);
+      }
+
+    }
+  }
+
+  &__contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__title {
+    margin-bottom: clamp(5px, calc(3.416px + 0.495vw), 10px);
+  }
+
+  &__logo {
+    & img {
+      display: block;
+      max-width: 100%;
+      min-height: 48px;
+    }
+  }
+
+  &__text {
+    margin-bottom: clamp(10px, calc(6.832px + 0.99vw), 20px);
+  }
+
+  &__socials {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  &__icon {
+    color: #d7dddf;
+    font-size: 18px;
+    height: 18px;
+    width: 18px;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      font-size: 24px;
+      color: #72aec8;
+    }
+  }
+
+  &__down {
+    padding: 21px 0 24px 0;
+    display: flex;
+    justify-content: space-between;
+
+    @media(max-width: $tablet) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+
+  &__col {
+    display: flex;
+    gap: 46px;
+
+    @media(max-width:$mobileSmall) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 0 14px 0;
+    }
+  }
+
+  &__ship {
+    display: flex;
+    gap: 5px;
+
+    &-dhl {
+      font-size: clamp(8px, calc(6.8px + 0.375vw), 14px);
+      color: #d7dddf;
+    }
+
+    &-swipe {
+      font-size: clamp(12px, calc(9.6px + 0.75vw), 24px);
+      color: #d7dddf;
+    }
+  }
+
+  &__payment {
+    display: flex;
+    gap: 10px;
+
+    &-icon {
+      font-size: clamp(12px, calc(9.6px + 0.75vw), 24px);
+      color: #d7dddf;
+    }
+  }
+}

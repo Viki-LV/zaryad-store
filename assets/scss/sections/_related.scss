@@ -1,0 +1,62 @@
+.related {
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+  }
+
+  &__title {
+    font-family: $second-family;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 114%;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #272727;
+  }
+
+  &__button {
+    font-family: $font-family;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 148%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #272727;
+  }
+
+  &__item {
+    &-image {
+      & img {
+        display: block;
+        max-width: 100%;
+        margin-bottom: 10px;
+      }
+    }
+
+    &-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    &-title {
+      font-family: $second-family;
+      font-weight: 400;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #272727;
+    }
+
+    &-price {
+      font-family: $font-family;
+      font-weight: 400;
+      font-size: 20px;
+      letter-spacing: 0.03em;
+      color: #72aec8;
+    }
+  }
+}
